@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fb" />
+    <meta name="description" content="Convert, edit, and organize your files in one simple workspace." />
+    <title>Forma — your files, in the right format</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Forma home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>forma<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#tools">Tools</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+        <a class="nav-link" href="#privacy">Privacy</a>
+      </nav>
+      <div class="topbar-actions">
+        <span class="secure-note"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8V5.8a4.5 4.5 0 0 1 9 0V8m-10 0h11v9h-11z" /></svg>Files stay on your device</span>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="tools">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> THE CALM WAY TO HANDLE FILES</div>
+          <h1>Your files,<br />in the <span>right format.</span></h1>
+          <p>Convert, edit, and get on with your day. Everything you need, right here.</p>
+          <div class="hero-perks">
+            <span><b>01</b> Simple by design</span>
+            <span><b>02</b> Private by default</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✳</div>
+          <div class="floating-file file-back"><span class="file-glyph glyph-xls">X</span><span class="file-label">report.xlsx</span></div>
+          <div class="floating-file file-front"><span class="file-glyph glyph-pdf">P</span><span class="file-label">final-copy.pdf</span><span class="file-check">✓</span></div>
+          <div class="art-center"><span class="art-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="File conversion workspace">
+        <div class="workspace-heading">
+          <div><span class="section-kicker">GET STARTED</span><h2>What would you like to do?</h2></div>
+          <label class="search-wrap"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.7"></circle><path d="m13 13 4 4"></path></svg><input id="tool-search" type="search" placeholder="Find a tool" aria-label="Find a tool" /><kbd>⌘ K</kbd></label>
+        </div>
+        <div class="category-row" role="tablist" aria-label="Tool categories">
+          <button class="category active" data-category="all" role="tab" aria-selected="true">All tools <span>10</span></button>
+          <button class="category" data-category="convert" role="tab" aria-selected="false">Convert</button>
+          <button class="category" data-category="images" role="tab" aria-selected="false">Images</button>
+          <button class="category" data-category="edit" role="tab" aria-selected="false">PDF tools</button>
+        </div>
+        <div class="tool-grid" id="tool-grid"></div>
+        <div class="privacy-strip" id="privacy">
+          <div class="privacy-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6z"></path><path d="m9 12 2 2 4-4"></path></svg></div>
+          <div><strong>Your files are yours. Always.</strong><p>Processing happens in your browser. We never upload or store your documents.</p></div>
+          <span class="privacy-badge"><span></span> PRIVATE &amp; SECURE</span>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="how-intro"><span class="section-kicker">NO LEARNING CURVE</span><h2>Three steps.<br />That's the whole thing.</h2><p>No sign-up, no complicated settings. Just your file, handled simply.</p></div>
+        <div class="steps">
+          <article class="step"><span class="step-number">01</span><div class="step-icon icon-upload">↑</div><h3>Choose a tool</h3><p>Pick what you need from our collection of everyday file tools.</p></article>
+          <article class="step"><span class="step-number">02</span><div class="step-icon icon-process">↗</div><h3>Add your file</h3><p>Drag it in or browse your device. Your file never leaves your browser.</p></article>
+          <article class="step"><span class="step-number">03</span><div class="step-icon icon-download">↓</div><h3>That's a wrap</h3><p>Download your finished file and get back to what matters.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>forma<span class="brand-period">.</span></span></a><span>Good things happen when files just work.</span><span>Made for the little things.</span></footer>
+
+    <dialog class="tool-dialog" id="tool-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <div class="dialog-header">
+          <div class="dialog-tool-icon" id="dialog-icon"></div>
+          <div class="dialog-heading"><div class="dialog-eyebrow">YOUR WORKSPACE</div><h2 id="dialog-title"></h2></div>
+          <button class="close-dialog" aria-label="Close tool">×</button>
+        </div>
+        <p class="dialog-description" id="dialog-description"></p>
+        <div class="format-switch" id="format-switch"></div>
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose a file or drag and drop">
+          <input id="file-input" type="file" hidden />
+          <div class="upload-illustration"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 29V8m0 0-8 8m8-8 8 8M9 26v9a2 2 0 0 0 2 2h22a2 2 0 0 0 2-2v-9" /></svg></div>
+          <h3>Drop your file here</h3><p>or <button class="browse-button" type="button">browse your device</button></p>
+          <span class="drop-hint" id="drop-hint">DOCX, XLSX, PPTX, PDF, JPG or PNG · Max 50 MB</span>
+        </div>
+        <div class="file-card" id="file-card" hidden>
+          <div class="file-card-icon" id="file-card-icon"></div>
+          <div class="file-meta"><strong id="file-name"></strong><span id="file-size"></span></div>
+          <button class="remove-file" aria-label="Remove file">×</button>
+        </div>
+        <div class="editor-tools" id="editor-tools" hidden>
+          <div class="editor-label">QUICK EDITS <span>These changes are applied to your downloaded PDF.</span></div>
+          <div class="edit-options">
+            <button data-edit="text"><span>Ｔ</span> Add text</button>
+            <button data-edit="highlight"><span class="highlight-swatch"></span> Highlight</button>
+            <button data-edit="rotate"><span>↻</span> Rotate page</button>
+          </div>
+          <label class="edit-text-entry" id="edit-text-entry" hidden>Text for the first page<input id="edit-text" type="text" maxlength="120" value="Note added with Forma" /></label>
+          <div class="edit-note" id="edit-note" aria-live="polite"></div>
+        </div>
+        <div class="dialog-error" id="dialog-error" role="alert" hidden></div>
+        <div class="processing-status" id="processing-status" aria-live="polite" hidden><span class="spinner"></span><span id="processing-label">Working on it…</span></div>
+        <button class="primary-button" id="process-button" disabled><span id="process-label">Choose a file to continue</span><span>→</span></button>
+        <p class="dialog-privacy"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6V4.5a3.5 3.5 0 0 1 7 0V6m-8 0h9v7h-9z" /></svg> Secure processing. Your files stay on this device.</p>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
